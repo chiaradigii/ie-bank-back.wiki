@@ -19,9 +19,11 @@
 
 # 1.0 Introduction
 
+The Software Requirements Specification (SRS) serves as a comprehensive document outlining the specifications, functionality, and quality requirements of the IE Bank Corp's Bank Account Management System. This system aims to provide efficient and secure management of bank accounts, offering a seamless experience to both users and administrators.
+
 ## 1.1 Purpose
 
-The purpose of this document is to build an online bank to manage the account management system for the web application
+The primary purpose of this SRS is to establish a clear understanding of the system's requirements, guiding the development process, and ensuring alignment with IE Bank Corp's business objectives. It serves as a reference for all stakeholders, including developers, testers, project managers, and business analysts.
 
 ## 1.2 Features and capabilities
 
@@ -39,7 +41,23 @@ The features and capabilities of the system include:
 * The users are able to submit the account country when they are creating a new account
 
 
-This section should also summarize the decision to develop software of a particular type.For many software types, certain sections are not applicable
+## 1.4 Git Workflow Strategy
+
+IE Bank Corp is committed to adopting best practices in software development, fostering collaboration, and ensuring code quality. To achieve these goals, we have chosen the Git Feature Workflow as our version control and collaboration strategy.
+
+### **Git Feature Workflow**
+
+The Git Feature Workflow is designed to streamline the development process by organizing work into feature branches, facilitating code reviews, and ensuring a stable and reliable codebase. This workflow emphasizes code quality, collaboration, and effective release management.
+
+In this workflow:
+
+* Feature branches are used to isolate and develop new features or tasks.
+* Pull Requests (PRs) are created for code review and merging.
+* Code reviews are conducted to maintain code quality.
+* Continuous Integration (CI) automates testing and deployment.
+* Releases are prepared systematically to ensure a stable product.
+
+This strategy enhances our development process, promotes efficient collaboration among team members, and ultimately delivers a robust and reliable Bank Account Management System.
 
 # 2. Constrains
 
@@ -223,7 +241,7 @@ The deployment workflow is done using GitHub Actions for automated deployments.
 * The software should be easy to maintain, with scheduled maintenance activities that minimize user disruption.
 * A dedicated support team or process should promptly address user inquiries, issues, and requests.
 * Real-time monitoring and alerting mechanisms should detect and report errors or anomalies.
-* ersion control systems should manage the source code to track changes and support collaboration.
+* version control systems should manage the source code to track changes and support collaboration.
 * Regular data backups and a disaster recovery plan should ensure data integrity and system availability.
 * Comprehensive documentation, including system architecture and troubleshooting guides, should be available.
 
@@ -303,7 +321,7 @@ Below is a simplified Entity-Relationship Diagram (ERD) representing the core en
 
 ## 8. Software Quality Assurance (SQA) Requirements
 
-### Test Plan
+### 8.1. Test Plan
 
 **Objective:**
 The primary objective of the test plan is to ensure the quality, functionality, and reliability of the bank account management system. It outlines the testing approach, strategies, and resources required for effective testing.
@@ -336,3 +354,37 @@ The testing process will encompass the following phases:
 * **Development Environment**: Local development environments for developers.
 * **Staging Environment**: For integration testing.
 * **User Acceptance Testing (UAT) Environment:** To mimic the production environment for UAT.
+
+### 8.2. SDLC: Software Development Lifecycle
+
+The Software Development Lifecycle (SDLC) adopted by IE Bank Corp is a systematic approach to software development that encompasses planning, design, development, testing, deployment, and maintenance phases. Central to our SDLC is the use of the **Git Feature Workflow **as the version control and collaboration strategy. This workflow ensures a structured and efficient development process, enhancing code quality, collaboration, and release management.
+
+## Git Feature Workflow
+The Git Feature Workflow is a key component of our SDLC, providing a framework for managing code changes and facilitating collaborative development efforts. This workflow is integral to our development process, and all team members are expected to adhere to its principles and practices. Below are the key aspects of the Git Feature Workflow:
+
+### **1. Branch Management**
+
+Main Branch (main): Represents the stable production-ready code.
+Feature Branches: Created for each new feature, task, or bug fix, named descriptively.
+
+**### 2. Pull Requests (PRs)**
+
+All code changes are made in feature branches.
+PRs are created to merge feature branches into the main branch.
+Code reviews are required for PR approval.
+
+**### 3. Code Reviews**
+
+PRs undergo thorough code reviews to ensure quality and consistency.
+Reviewers provide feedback and approve PRs before merging.
+
+**### 4. Continuous Integration (CI)**
+
+CI/CD pipelines automate testing and deployment processes.
+Automated tests are run on feature branches to catch issues early.
+
+**### 5. Release Management**
+
+Release branches may be created for final testing and versioning.
+Releases are systematically prepared and deployed to ensure stability.
+
