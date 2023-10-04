@@ -80,11 +80,16 @@ Frontend (GitHub Repository: [link])
 Backend (GitHub Repository: [link])
 Infrastructure (GitHub Repository: [link])
 
-b. System Architecture design
+b.1 System Architecture design
 
 The global architecture of the IE Bank system as shown in below diagram:
 
 <img width="658" alt="image" src="https://github.com/chiaradigii/IE-bank-be/assets/77933300/62138d89-501b-4c8d-9d10-71f88e50eae6">
+
+b.2 User Interaction 
+
+![image](https://github.com/chiaradigii/ie-bank-back/assets/77933300/e58cf2b8-e721-4450-b868-6fac17271542)
+
 
 ### Frontend Architecture
 
