@@ -201,55 +201,205 @@ The deployment workflow is done using GitHub Actions for automated deployments.
 # 6. Non-Functional Requirements
 
 **1. Performance Requirements:**
-* The web application must provide responsive and smooth user interactions, ensuring that pages load within acceptable time limits.
-* The system must be able to handle concurrent user requests efficiently without significant performance degradation.
-* The API responses should be delivered promptly, with low latency, even during peak usage.
+
+a. Responsiveness and Page Load Time:
+
+The web application must provide highly responsive user interactions, ensuring that user actions, such as clicking buttons or navigating between pages, result in immediate visual feedback.
+Pages should load within a maximum acceptable time limit of 2 seconds for standard pages and 3 seconds for data-intensive pages.
+For actions where users expect an instant response, such as submitting a form or clicking a button, a response time of 0.1 second (100 milliseconds) or less is the target. This means that no special feedback is necessary except to display the result.
+
+b. Concurrency Handling:
+
+The system must efficiently handle a minimum of 500 concurrent user requests during peak usage hours without experiencing performance degradation.
+The system should scale horizontally to accommodate additional concurrent users beyond this minimum threshold.
+
+c. API Response Time:
+
+API responses must be delivered with low latency, aiming for an average response time of less than 100 milliseconds.
+Even during peak usage, API responses should not exceed an average response time of 300 milliseconds.
 
 **2. Scalability:**
-* The application should be designed to scale horizontally to accommodate increased user traffic or additional features in the future.
-* It should support load balancing strategies for distributing requests across multiple servers if needed.
 
-**3. Security:**
-* The application must implement robust security measures to protect user data, including encryption for sensitive information.
-* User authentication and authorization mechanisms should be secure and prevent unauthorized access.
-* The system should protect against common web vulnerabilities such as SQL injection, Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF).
+a. Horizontal Scaling:
 
-**4. Availability:**
-* The application should be highly available, with minimal planned downtime for maintenance or updates.
-* It should include mechanisms for failover and disaster recovery to ensure uninterrupted service.
-* Reliability:
-* The system must be reliable, with minimal errors or crashes.
-* It should have mechanisms in place to handle errors gracefully and recover from failures.
+The application must be designed to scale horizontally to accommodate increased user traffic or additional features in the future.
+It should support automatic horizontal scaling to handle at least a 100% increase in concurrent user traffic during peak periods.
+Horizontal scaling should be seamless and should not require manual intervention.
 
-**5. Usability:**
-* The user interface should be intuitive and user-friendly, catering to users with varying levels of technical expertise.
-* Accessibility guidelines (e.g., WCAG) should be followed to ensure usability for individuals with disabilities.
+b. Load Balancing:
 
-**6. Maintainability:**
-* The codebase should be well-structured and maintainable, following coding standards and best practices.
-* Documentation should be provided for developers to facilitate future maintenance and updates.
-* Portability:
-* The application should be designed to be portable across different web browsers and operating systems.
-* Any dependencies or libraries used should be compatible and maintainable over time.
+The system should support load balancing strategies for distributing incoming requests evenly across multiple server instances.
+Load balancing algorithms should be implemented to ensure that no server becomes overloaded while others are underutilized.
+During peak usage, the system should be capable of distributing requests in a manner that maintains an average response time of less than 300 milliseconds.
 
-**7. Compliance and Standards:**
-* The application should adhere to industry standards and regulations, including data protection and privacy laws where applicable.
+**3. Security Requirements:**
 
-**8. Monitoring and Logging:**
-* The system should implement comprehensive logging and monitoring capabilities to track application health, performance, and security.
-* It should integrate with monitoring tools like Azure Application Insights.
+a. Data Protection:
+
+The application must implement robust security measures to protect user data, including encryption for sensitive information.
+Sensitive data, such as user passwords and financial details, should be stored using the strong encryption algorithm AES-256.
+
+b. User Authentication and Authorization:
+
+User authentication and authorization mechanisms should be secure and prevent unauthorized access.
+Role-based access control (RBAC) should be implemented to ensure that users can only access data and features appropriate to their roles.
+
+c. Vulnerability Protection:
+
+The system should protect against common web vulnerabilities such as SQL injection, Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF).
+Regular security assessments and penetration testing should be conducted to identify and mitigate vulnerabilities.
+
+
+Certainly, here are the refined and more specific versions of the requirements related to security, availability, reliability, usability, maintainability, portability, compliance, monitoring, and testing:
+
+3. Security Requirements:
+
+a. Data Protection:
+
+The application must implement robust security measures to protect user data, including encryption for sensitive information.
+Sensitive data, such as user passwords and financial details, should be stored using strong encryption algorithms (e.g., AES-256).
+b. User Authentication and Authorization:
+
+User authentication and authorization mechanisms should be secure and prevent unauthorized access.
+Role-based access control (RBAC) should be implemented to ensure that users can only access data and features appropriate to their roles.
+c. Vulnerability Protection:
+
+The system should protect against common web vulnerabilities such as SQL injection, Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF).
+Regular security assessments and penetration testing should be conducted to identify and mitigate vulnerabilities.
+
+**4. Availability and Reliability Requirements:**
+
+a. High Availability:
+
+The application should maintain a high level of availability, with planned downtime kept to a minimum for maintenance or updates.
+Target availability should be at least 99.9% uptime annually.
+
+b. Failover and Disaster Recovery:
+
+Failover mechanisms should be in place to ensure uninterrupted service in case of server or infrastructure failures.
+Comprehensive disaster recovery plans should be documented and tested regularly to recover from catastrophic events.
+
+**5. Usability Requirements:**
+
+a. Intuitive User Interface:
+
+The user interface should be intuitive and user-friendly, catering to users with varying levels of technical expertise.
+User feedback and usability testing should be conducted to optimize the interface.
+
+b. Accessibility Compliance:
+
+Accessibility guidelines, such as Web Content Accessibility Guidelines (WCAG), should be followed to ensure usability for individuals with disabilities.
+The application should support assistive technologies and provide alternative text for non-text content.
+
+**6. Maintainability and Portability Requirements:**
+
+a. Codebase Maintainability:
+
+The codebase should be well-structured and maintainable, following coding standards and best practices.
+Code reviews and automated code quality checks should be conducted regularly.
+
+b. Comprehensive Documentation:
+
+Documentation should be provided for developers to facilitate future maintenance and updates.
+Documentation should cover code structure, APIs, configuration, and deployment procedures.
+
+c. Cross-Browser Compatibility:
+
+The application should be designed to be portable across different web browsers (Chrome, Firefox, Edge) and operating systems (Windows, macOS).
+Compatibility testing should be performed on major browser versions.
+
+**7. Compliance and Standards Requirements:**
+
+a. Regulatory Compliance:
+
+The application should adhere to industry standards and regulations, including data protection and privacy laws where applicable.
+Compliance checks and audits should be conducted every 3 months.
+
+**8. Monitoring and Logging Requirements:**
+
+a. Comprehensive Logging:
+
+The system should implement comprehensive logging and monitoring capabilities to track application health, performance, and security.
+Logs should capture relevant events, errors, and security incidents.
+
+b. Integration with Monitoring Tools:
+
+The application should integrate with monitoring tools like Azure Application Insights to provide real-time insights into application behavior.
 
 **9. Testing:**
-* Thorough testing procedures, including unit tests and functional tests, should be in place to ensure the stability and reliability of the software.
+
+Thorough testing procedures, including unit tests and functional tests, should be in place to ensure the stability and reliability of the software.
+Test coverage should target critical paths and user interactions.
 
 **10. System Maintenance and Support**
-* The software should be easy to maintain, with scheduled maintenance activities that minimize user disruption.
-* A dedicated support team or process should promptly address user inquiries, issues, and requests.
-* Real-time monitoring and alerting mechanisms should detect and report errors or anomalies.
-* version control systems should manage the source code to track changes and support collaboration.
-* Regular data backups and a disaster recovery plan should ensure data integrity and system availability.
-* Comprehensive documentation, including system architecture and troubleshooting guides, should be available.
 
+a. Dedicated Support Team:
+
+A dedicated support team or process should be in place to promptly address user inquiries, issues, and requests.
+Support staff should be accessible through multiple channels, including email, chat, and a dedicated support portal.
+
+b. Performance Metrics:
+
+The system should continuously monitor key performance metrics, including but not limited to:
+Response time for user interactions.
+Server resource utilization (CPU, memory, disk).
+Database query execution times.
+Network latency.
+Error rates and error types.
+
+c. Immediate Alerting for Critical Incidents:
+
+Real-time monitoring systems should be configured to detect critical incidents based on predefined thresholds for performance metrics.
+In the event of a critical incident, alerts should be triggered instantly, with no more than a one-minute delay, to ensure rapid response and issue resolution.
+
+d. Escalation Procedures:
+
+Escalation procedures should be established to address incidents that are not resolved within defined timeframes.
+In case of unresolved critical incidents, the alerting system should automatically escalate notifications to designated personnel or teams.
+
+e. Alerting Channels:
+
+Alerts should be delivered through multiple channels to ensure timely notifications, including email, SMS, and dedicated alerting tools.
+
+f. Monitoring Tools:
+
+The system should employ industry-standard monitoring tools (e.g., Prometheus, Grafana) to collect, analyze, and visualize performance metrics.
+Monitoring dashboards should be available to authorized personnel for real-time visibility into system health.
+
+g. Response Time Objectives (RTOs):
+
+Response time objectives (RTOs) should be defined for different types of incidents, specifying the maximum allowable response time for each severity level.
+
+h. Incident Logging and Reporting:
+
+All incidents, alerts, and responses should be logged for auditing and analysis purposes.
+Incident reports should be generated automatically and made available to stakeholders.
+
+**11. Version Control System Requirements:**
+
+i. Git Usage:
+
+The primary version control system shall be Git for managing source code and related assets.
+
+ii. Branching and Merging:
+
+Clear branching and merging strategies shall be defined and documented to govern the development process.
+A main development branch 'main' shall serve as the baseline for ongoing development.
+Feature branches shall be created for each new feature or bug fix and shall have a naming convention that reflects their purpose (e.g., 'feature/my-feature').
+Pull requests or merge requests (PRs/MRs) shall be used for code reviews and collaboration.
+The criteria for merging code from feature branches to the main development branch shall be well-defined, including code review and testing requirements.
+
+iii. Commit Conventions:
+
+Standardized commit message format shall be followed to provide clear change information. Commit messages should reference relevant issue or feature tracking IDs.
+
+iv. Code Quality Metrics:
+
+Code reviews shall be mandatory for all code changes, including bug fixes and new features.
+Code quality metrics (e.g., code coverage, code style compliance) shall be measured and reported as part of the CI/CD pipeline
+
+v. Documentation:
+- Documentation for version control procedures shall be maintained and accessible to the team.
 
 # 7. Software Modeling
 
