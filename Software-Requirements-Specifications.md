@@ -489,20 +489,38 @@ The testing process will encompass the following phases:
 * **Scope**: Backend API code.
 * **Testing Tools**: Python testing frameworks (e.g., pytest).
 
+**Objective**: Verify the correctness of individual components and functions within the software. It should perform an automated testing of all the Individual functions, methods, and modules based on requirements and design documents, evaluating different scenarios.
+**Scope**: Backend API code.
+**Testing Tools**: Python testing framework pytest
+Documentation: Test results and coverage reports are generated and stored.
+
 **2. Functional Testing:**
-* **Objective**: To validate that the software functions as expected and meets specified requirements.
-* **Scope**: End-to-end testing of system functionalities.
-* **Testing Tools:** Testing frameworks (e.g., Selenium for frontend, API testing tools for backend).
+
+**Objective**: Validate that the software functions as expected and meets specified requirements. Features and functionalities based on requirements and design documents should be tested.
+**Scope**: End-to-end testing of system functionalities.
+**Where to Test:** Staging and UAT environments.
+**Who Tests:** QA team, developers, and business analysts.
+**Test Schedule:** Continuous testing during development and pre-release. Periodic regression testing with each release.
+**Documentation**: Test cases, test results, and issue reports are documented and tracked.
 
 **3. Integration Testing:**
-* **Objective**: To assess the interactions between different system components, ensuring they work cohesively.
+* **Objective**: To assess the interactions between different system components, ensuring they work cohesively. Interactions and data flows between system components based on requirements and design documents should be tested
 * **Scope**: Testing interactions between frontend, backend, and database.
 * **Testing Tools**: Tools for simulating API calls and database interactions.
+**Where to Test**: Staging environment.
+**Who Tests: **Integration testing team, developers, and system architects.
+**Test Schedule:** Integration testing cycles during development and pre-release and after significant code changes or updates.
+**Documentation**: Detailed test cases, logs of interactions, and integration test reports are maintained.
 
 **4. User Acceptance Testing (UAT):**
-* **Objective**: To allow business analysts and users to validate the application's functionality and usability.
+* **Objective**: To allow business analysts and users to validate the application's functionality and usability. Real-world usage scenarios based on business requirements and user stories.
 * **Scope**: End-to-end testing with real users simulating real-world scenarios.
 * **Testing Tools:** Manual testing by business analysts and users.
+**How to Test**: Manual testing, user feedback, and validation against acceptance criteria.
+**Where to Test**: Dedicated UAT environment mimicking production..
+**Who Tests**: Business analysts, end-users, and UAT coordinators.
+**Test Schedule**: UAT cycles planned before production releases.
+**Documentation**: UAT test scripts, user feedback reports, and UAT summary reports are documented.
 
 **Test Environment:**
 
