@@ -76,9 +76,9 @@ a. System
 
 The components of the IE Bank system are:
 
-Frontend (GitHub Repository: https://github.com/chiaradigii/ie-bank-front)
-Backend (GitHub Repository: https://github.com/chiaradigii/ie-bank-back)
-Infrastructure (GitHub Repository: https://github.com/chiaradigii/ie-bank-infra)
+* Frontend (GitHub Repository: https://github.com/chiaradigii/ie-bank-front)
+* Backend (GitHub Repository: https://github.com/chiaradigii/ie-bank-back)
+* Infrastructure (GitHub Repository: https://github.com/chiaradigii/ie-bank-infra)
 
 b.1 System Architecture design
 
