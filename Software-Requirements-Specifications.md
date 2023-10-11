@@ -83,8 +83,8 @@ The components of the IE Bank system are:
 b.1 System Architecture design
 
 The global architecture of the IE Bank system as shown in below diagram:
+<img width="1167" alt="image" src="https://github.com/chiaradigii/ie-bank-back/assets/77933300/604c9d99-dd8c-4818-a0e4-807157738ed0">
 
-![image](https://github.com/chiaradigii/IE-bank-be/assets/77933300/62138d89-501b-4c8d-9d10-71f88e50eae6)
 
 b.2 User Interaction 
 
