@@ -19,7 +19,12 @@
 
 # 1.0 Introduction
 
-The Software Requirements Specification (SRS) serves as a comprehensive document outlining the specifications, functionality, and quality requirements of the IE Bank Corp's Bank Account Management System. This system aims to provide efficient and secure management of bank accounts, offering a seamless experience to both users and administrators.
+This Software Requirements Specification (SRS) document outlines the requirements and objectives for the development of the bank account management system at IE Bank Corp. As part of the IT development department, we are entrusted with continuing the enhancement and deployment of this system to meet the evolving needs of the organization and its customers.This system aims to provide efficient and secure management of bank accounts, offering a seamless experience to both users and administrators.
+
+**Background**
+
+IE Bank Corp is committed to delivering superior financial solutions that are tailored to the unique needs of its customers. To uphold this commitment, the organization is seeking to implement new features and improvements to the existing web application. These enhancements aim to empower users and ensure a seamless banking experience. Additionally, addressing technical debt is a priority to maintain the system's integrity and efficiency.
+
 
 ## 1.1 Purpose
 
