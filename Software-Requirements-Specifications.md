@@ -438,8 +438,6 @@ v. Documentation:
 
 ## 7.1 Class Model
 
-![Untitled Diagram drawio-2](https://github.com/chiaradigii/IE-bank-be/assets/77933300/c2debf35-239f-468a-a69d-0cd50dd3c7a2)
-
 
 **Class Descriptions:**
 
@@ -462,7 +460,8 @@ Entity-Relationship Diagram (ERD)
 
 Below is a simplified Entity-Relationship Diagram (ERD) representing the core entities and their relationships within the database for your software:
 
-![Untitled Diagram drawio-3](https://github.com/chiaradigii/IE-bank-be/assets/77933300/70a5a219-202f-4595-a837-2b2b0d6a7c28)
+![class-diagramdrawio](https://github.com/chiaradigii/ie-bank-back/assets/77933300/cd9be110-fc7b-4bc5-8c6b-eeed73eadf6c)
+
 
 ## 8. Software Quality Assurance (SQA) Requirements
 
